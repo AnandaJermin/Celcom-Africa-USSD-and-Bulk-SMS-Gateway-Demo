@@ -12,4 +12,4 @@ There are 3 ussd menu examples under the examples folder. The first example cont
 
 # Architecture
 
-![alt text](https://github.com/AnandaJermin/ussd-demo/blob/main/demoapp.jpg?raw=true)
+![alt text](https://github.com/AnandaJermin/Celcom-Africa-USSD-and-Bulk-SMS-Gateway-Demo/blob/main/demoapp.jpg?raw=true)
